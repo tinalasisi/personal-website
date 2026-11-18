@@ -40,7 +40,7 @@ export const events: EventEntry[] = [
     end: '2026-11-22',
     where: 'St. Louis, MO',
     title: 'AAA Annual Meeting',
-    summary: "I'll be at the American Anthropological Association's 2026 Annual Meeting.",
+    summary: "The American Anthropological Association's 2026 Annual Meeting.",
     href: 'https://annualmeeting.americananthro.org/',
   },
   {
