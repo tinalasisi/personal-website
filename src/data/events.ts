@@ -49,7 +49,8 @@ export const events: EventEntry[] = [
     start: '2026-12-02',
     where: 'Providence, RI',
     title: 'Computational Biology Seminar at Brown University',
-    summary: 'Center for Computational Molecular Biology.',
+    summary:
+      '“What Counts as a Phenotype? Hair, Skin and the Units that Genetics Can Map.” Center for Computational Molecular Biology.',
     href: 'https://ccmb.brown.edu/events/computational-biology-seminar-series',
   },
   {
